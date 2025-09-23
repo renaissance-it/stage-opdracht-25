@@ -46,6 +46,16 @@ En hier is een goede instructievideo over het gebruik van Filament met Laravel:
 
 https://www.youtube.com/watch?v=GXsMX9gI-uI&ab_channel=LaravelDaily
 
+
+## Price formatting
+Om de prijs in centen te formatteren naar euro's, is er een helper class `PriceFormatter` gemaakt in `app/Services/PriceFormatter.php`. Deze class bevat een statische methode `format` die een prijs in centen omzet naar een leesbaar formaat in euro's.
+
+```php
+use App\Services\PriceFormatter;
+
+echo PriceFormatter::format(12345);
+```
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
