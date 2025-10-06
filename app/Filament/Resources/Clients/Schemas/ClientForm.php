@@ -3,11 +3,15 @@
 namespace App\Filament\Resources\Clients\Schemas;
 
 use Filament\Forms\Components\TextInput;
+<<<<<<< Updated upstream
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\SelectInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
 use App\Models\User;
+=======
+use Filament\Schemas\Schema;
+>>>>>>> Stashed changes
 
 class ClientForm
 {
@@ -19,7 +23,11 @@ class ClientForm
                     ->required(),
                 TextInput::make('last_name')
                     ->required(),
+<<<<<<< Updated upstream
                 TextInput::make('email')->unique(ignoreRecord: false)
+=======
+                TextInput::make('email')
+>>>>>>> Stashed changes
                     ->label('Email address')
                     ->email()
                     ->required(),
@@ -27,6 +35,7 @@ class ClientForm
                     ->tel()
                     ->default(null),
                 TextInput::make('address')
+<<<<<<< Updated upstream
                     ->default(null)
                     ->required(),
                 TextInput::make('city')
@@ -69,6 +78,21 @@ class ClientForm
                 TextInput::make('vat_number')
                     ->default(null)
                     ->hidden(fn (callable $get) => ! $get('is_company')),
+=======
+                    ->default(null),
+                TextInput::make('city')
+                    ->default(null),
+                TextInput::make('postal_code')
+                    ->default(null),
+                TextInput::make('state')
+                    ->default(null),
+                TextInput::make('country')
+                    ->default(null),
+                TextInput::make('company')
+                    ->default(null),
+                TextInput::make('vat_number')
+                    ->default(null),
+>>>>>>> Stashed changes
             ]);
     }
 }
