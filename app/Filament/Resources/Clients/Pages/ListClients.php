@@ -5,10 +5,7 @@ namespace App\Filament\Resources\Clients\Pages;
 use App\Filament\Resources\Clients\ClientResource;
 use Filament\Actions\CreateAction;
 use Filament\Resources\Pages\ListRecords;
-<<<<<<< Updated upstream
 use Filament\Tables\Concerns\InteractsWithTable;
-=======
->>>>>>> Stashed changes
 
 class ListClients extends ListRecords
 {
