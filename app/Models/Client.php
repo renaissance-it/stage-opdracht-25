@@ -4,14 +4,17 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
+
 class Client extends Model
 {
+    
     /**
      * The attributes that are mass assignable.
      *
      * @var array<string>
      */
     protected $fillable = [
+        'subscription',
         'first_name',
         'last_name',
         'email',
@@ -22,6 +25,7 @@ class Client extends Model
         'state',
         'country',
         'company',
+        // 'is_company',
         'vat_number',
     ];
 
@@ -35,6 +39,19 @@ class Client extends Model
         return $this->hasMany(Subscription::class);
     }
 
+//  /**
+//      * @return array<string, string>
+//      */
+//     protected function casts(): array
+//     {
+//         return [
+//             'is_company' => 'boolean',
+//             '1' => 'true',
+//             '0' => 'false',
+//         ];
+//     }
+
+
     /**
      * Get the domain name registrations for the client.
      *
@@ -45,3 +62,4 @@ class Client extends Model
         return $this->hasMany(DomainNameRegistration::class);
     }
 }
+
